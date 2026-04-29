@@ -1,0 +1,14 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "com.deb2y.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+	],
+	"client": [
+		"ChatInputSuggestorMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}
